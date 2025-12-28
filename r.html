@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(270deg, #ff6ec4, #7873f5, #42e695);
+            background-size: 600% 600%;
+            animation: bgMove 10s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        @keyframes bgMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            animation: fadeIn 2s ease;
+            max-width: 400px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            animation: glow 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #fff;
+            }
+            to {
+                text-shadow: 0 0 20px #ffeb3b;
+            }
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #fff;
+            color: #6a11cb;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ffeb3b;
+            color: #000;
+            transform: scale(1.1);
+        }
+
+        .emoji {
+            font-size: 2em;
+            margin-bottom: 10px;
+            animation: float 2s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    
+    <audio id="lagu" autoplay loop>
+        <source src="birthday.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung audio.
+    </audio>
+
+    <div class="card">
+        <div class="emoji">🎉🎂🎁</div>
+        <h1>Happy Roby Day !!</h1>
+        <p>
+            Di hari bahagia ini, semoga obi jadi pribadi yang lebih baik ya
+            panjang umur, sehat selalu, be happy.
+            Di umur obi yang ke-16 ini semoga banyak membawa obi kepada
+            hal baik ya... banyak rezeki, dikelilingi orang baik, doa terbaik pokonya. ✨  
+            Jadilah pribadi yang lebih dewasa disaat mengambil keputusan, semakin dewasa 
+            kamu, semakin dewasa juga pikiranmu. Jangan kecewakan orang terdekatmu dengan 
+            hal-hal yang tidak baik ya!! Jaga solatnya, makan, tidurnya. Semoga yang disemogakan
+            tercapai Amiin... Happy Birthday Roby Tia Nugraha... 💖
+       <button onclick="alert('Semoga harimu seindah senyummu 🎉')">
+             🎊
+        </button>
+    </div>
+
+</body>
+</html>
